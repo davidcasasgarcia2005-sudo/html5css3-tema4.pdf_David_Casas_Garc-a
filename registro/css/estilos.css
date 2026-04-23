@@ -1,0 +1,80 @@
+@font-face {
+    font-family: 'LeagueGothic';
+    src: url('../fonts/League_Gothic-webfont.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Acknowledgement';
+    src: url('../fonts/AcknowledgementMedium.woff') format('woff');
+}
+
+::selection {
+    background-color: #484848;
+    color: #fff;
+    text-shadow: none;
+}
+
+h1 {
+    font-family: 'Acknowledgement', sans-serif;
+    text-align: center;
+    padding: 20px;
+    background-image: url('../imgs-curso/bg-formtitle-left.png'), 
+                      url('../imgs-curso/bg-formtitle-right.png');
+    background-position: left center, right center;
+    background-repeat: no-repeat, no-repeat;
+    background-size: 100px auto;
+}
+
+label, #registro-submit {
+    font-family: 'LeagueGothic', sans-serif;
+    font-size: 1.4em;
+}
+
+input:required {
+    background-image: url('../imgs-curso/required.png');
+    background-position: right center;
+    background-repeat: no-repeat;
+}
+
+input:focus:valid {
+    background-image: url('../imgs-curso/valid.png');
+    background-position: right center;
+    background-repeat: no-repeat;
+}
+
+input:focus:invalid {
+    background-image: url('../imgs-curso/invalid.png');
+    background-position: right center;
+    background-repeat: no-repeat;
+}
+
+#registro {
+    width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+    background-image: url('../imgs-curso/fondoForm.jpg');
+    border-radius: 10px;
+}
+
+ul { 
+    list-style: none; 
+    padding: 0; 
+}
+
+li { 
+    margin-bottom: 20px; 
+}
+
+input[type="text"], 
+input[type="email"], 
+input[type="url"], 
+input[type="password"], 
+input[type="date"],
+input[type="number"] {
+    width: 90%;
+    padding: 8px;
+    display: block;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
